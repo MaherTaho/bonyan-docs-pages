@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="lb-title lb-desc">
+  <title id="lb-title">Load balancing diagram</title>
+  <desc id="lb-desc">Three clients send requests to one load balancer, which distributes them across three application servers.</desc>
+  <defs>
+    <marker id="lb-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6aa5f8"/>
+    </marker>
+    <filter id="lb-shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1e1b4b" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="400" rx="18" fill="#ffffff"/>
+
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#64748b" text-anchor="middle">
+    <text x="105" y="46" font-weight="700" letter-spacing="0.06em">CLIENTS</text>
+    <text x="360" y="46" font-weight="700" letter-spacing="0.06em">LOAD BALANCER</text>
+    <text x="612" y="46" font-weight="700" letter-spacing="0.06em">APPLICATION SERVERS</text>
+  </g>
+
+  <g filter="url(#lb-shadow)">
+    <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+      <rect x="40" y="74" width="130" height="44" rx="10" fill="#eef5ff" stroke="#b9d3fa" stroke-width="1.5"/>
+      <text x="105" y="101" font-size="14" font-weight="600" fill="#0f5fc4">Client 1</text>
+      <rect x="40" y="178" width="130" height="44" rx="10" fill="#eef5ff" stroke="#b9d3fa" stroke-width="1.5"/>
+      <text x="105" y="205" font-size="14" font-weight="600" fill="#0f5fc4">Client 2</text>
+      <rect x="40" y="282" width="130" height="44" rx="10" fill="#eef5ff" stroke="#b9d3fa" stroke-width="1.5"/>
+      <text x="105" y="309" font-size="14" font-weight="600" fill="#0f5fc4">Client 3</text>
+
+      <rect x="285" y="152" width="150" height="96" rx="16" fill="#1877F2"/>
+      <text x="360" y="191" font-size="16" font-weight="700" fill="#ffffff">Load</text>
+      <text x="360" y="212" font-size="16" font-weight="700" fill="#ffffff">balancer</text>
+      <text x="360" y="234" font-size="11" fill="#e3efff">900 requests / s</text>
+
+      <rect x="545" y="74" width="135" height="50" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="612" y="96" font-size="14" font-weight="600" fill="#1e293b">Server 1</text>
+      <text x="612" y="113" font-size="11" fill="#64748b">≈ 300 req / s</text>
+      <rect x="545" y="175" width="135" height="50" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="612" y="197" font-size="14" font-weight="600" fill="#1e293b">Server 2</text>
+      <text x="612" y="214" font-size="11" fill="#64748b">≈ 300 req / s</text>
+      <rect x="545" y="276" width="135" height="50" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="612" y="298" font-size="14" font-weight="600" fill="#1e293b">Server 3</text>
+      <text x="612" y="315" font-size="11" fill="#64748b">≈ 300 req / s</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#6aa5f8" stroke-width="2" stroke-linecap="round" marker-end="url(#lb-arrow)">
+    <path d="M 170 96 C 215 96, 245 178, 283 188"/>
+    <path d="M 172 200 L 281 200"/>
+    <path d="M 170 304 C 215 304, 245 222, 283 212"/>
+    <path d="M 437 188 C 478 188, 505 99, 543 99"/>
+    <path d="M 437 200 L 543 200"/>
+    <path d="M 437 212 C 478 212, 505 301, 543 301"/>
+  </g>
+
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="360" y="374">Health checks remove an unhealthy server; the remaining two share about 450 requests per second each.</text>
+  </g>
+</svg>

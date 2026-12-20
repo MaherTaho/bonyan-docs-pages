@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4a52"/>
+      <stop offset=".55" stop-color="#0f7b85"/>
+      <stop offset="1" stop-color="#26a8a5"/>
+    </linearGradient>
+    <linearGradient id="disk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#cfeff0" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="338" fill="url(#bg)"/>
+  <g opacity=".18" fill="none" stroke="#ffffff" stroke-width="1">
+    <path d="M0 56H600M0 112H600M0 168H600M0 224H600M0 280H600"/>
+    <path d="M60 0V338M120 0V338M180 0V338M240 0V338M300 0V338M360 0V338M420 0V338M480 0V338M540 0V338"/>
+  </g>
+  <g transform="translate(188 42)">
+    <path d="M0 44 C0 20 224 20 224 44 V224 C224 250 0 250 0 224Z" fill="url(#disk)" fill-opacity=".22" stroke="#ffffff" stroke-opacity=".65" stroke-width="2"/>
+    <ellipse cx="112" cy="44" rx="112" ry="26" fill="#ffffff" fill-opacity=".28" stroke="#ffffff" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M0 104 C0 128 224 128 224 104" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M0 164 C0 188 224 188 224 164" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M0 224 C0 248 224 248 224 224" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="92" cy="96" r="7" opacity=".85"/>
+    <circle cx="78" cy="166" r="5" opacity=".55"/>
+    <circle cx="506" cy="126" r="8" opacity=".8"/>
+    <circle cx="470" cy="86" r="4" opacity=".55"/>
+    <circle cx="530" cy="228" r="6" opacity=".65"/>
+    <circle cx="112" cy="244" r="4" opacity=".5"/>
+  </g>
+  <g fill="none" stroke="#d9f6f4" stroke-width="2" opacity=".65">
+    <path d="M92 96 C132 110 142 146 168 164"/>
+    <path d="M506 126 C478 140 462 152 448 164"/>
+    <path d="M470 86 C452 98 438 118 432 138"/>
+  </g>
+</svg>
